@@ -16,7 +16,7 @@ Team members:
 
 **Trello** [here](https://trello.com/invite/b/699440efaf9b6969db669cf3/ATTIb514498129d208acbeaae27dd7968ad3A4AF0AF5/proyecto-2)
 
-**Canva** [here](https://www.canva.com/design/DAHCOhKuCSw/EUPuDzkeWIc8vS
+**Canva** [here](https://www.canva.com/design/DAHCOhKuCSw/EUPuDzkeWIc8vS)
 
 How the game looks:
 
