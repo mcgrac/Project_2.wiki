@@ -20,7 +20,7 @@ Team members:
 
 How the game looks:
 
-<img width="1800" height="1008" alt="screenshot" src="https://github.com/user-attachments/assets/b796aa42-8d6b-479b-98a8-042b49c8b297" />
+<img width="1200" height="672" alt="screenshot" src="https://github.com/user-attachments/assets/b796aa42-8d6b-479b-98a8-042b49c8b297" />
 
 <img width="1920" height="1080" alt="Character Screen3" src="https://github.com/user-attachments/assets/302fef54-a7a2-4d57-a930-f4430121b8a2" />
 
