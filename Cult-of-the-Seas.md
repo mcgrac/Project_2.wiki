@@ -1,13 +1,14 @@
 Welcome to **Cult of the Seas**! An **indie rogue-like JRPG** set in an oceanic world where you take on a pirate crew and their adventures.
 This game is currently **in development** by us, The Pussicats.
+
+<img width="350" height="350" alt="PussycatDolls Logo" src="https://github.com/user-attachments/assets/cd049655-e3eb-4880-ab81-b9973b38ddcc" />
+
 Team members:
 - **Marc Sierra**: Tech and Team Lead 
 - **Bernat Pazos**: Design and Art Lead
 - **Marc Vendrell**: Main  Programmer
 - **Tomás Heurtley**: Narrative Lead and Sound Engineering
 - **Xavier Maria Macias**: Documentation
-
-![alt](https://drive.google.com/file/d/1236by9M99cFnsYpEfgGJ732bCXvsZxS2/view?usp=drive_link)
 
 #Content Links# 
 **Google Drive**: [here](https://drive.google.com/drive/folders/1nqISlLfL_4QrkGxLEal5BF8ksXgUqmQw?usp=drive_link)
