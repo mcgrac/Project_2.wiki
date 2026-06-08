@@ -8,7 +8,7 @@ Battles take place whenever the player engages with hostile factions. Before com
 
 At the start of every battle, each character must be assigned to one of three combat lanes:
 
-![alt](Images/selecting_lane.png)
+![Lane selection](Images/selecting_lane.png)
 
 ### Front Lane
 
