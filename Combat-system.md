@@ -8,6 +8,8 @@ Battles take place whenever the player engages with hostile factions. Before com
 
 At the start of every battle, each character must be assigned to one of three combat lanes:
 
+![alt](url)
+
 ### Front Lane
 
 The front lane is the first line of defense and is designed to absorb the majority of incoming attacks.
