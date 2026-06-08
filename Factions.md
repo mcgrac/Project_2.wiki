@@ -4,6 +4,8 @@ Factions play a central role in the progression of the game.
 
 Each island belongs to a specific faction, and the player's relationship with that faction determines the available interactions.
 
+![Map](https://github.com/mcgrac/Project_2/blob/main/Images/World_map.png)
+
 ## Neutral Factions
 
 Neutral factions allow players to:
