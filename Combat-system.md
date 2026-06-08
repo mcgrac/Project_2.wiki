@@ -48,6 +48,8 @@ This system encourages players to carefully consider their team composition and 
 
 ## Initiative System
 
+![Battle](https://github.com/mcgrac/Project_2/blob/main/Images/Battle.png)
+
 Combat progresses through a sequence of rounds, referred to as **ticks**.
 
 At the beginning of each tick, every character generates initiative.
