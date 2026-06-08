@@ -4,7 +4,6 @@ In **Cults of the Sea**, the player can control a total of **3 playable characte
 
 These characters form the core of the player's crew and are essential for surviving battles, managing factions, and progressing through the Great Blue.
 
----
 
 ## Character Roles
 
@@ -17,7 +16,6 @@ Some characters are better suited for:
 * Applying damage-over-time effects
 * Acting as defensive frontliners
 
----
 
 ## Stats System
 
@@ -35,7 +33,6 @@ As stats increase, all abilities that scale with them become more powerful.
 
 ![stats](https://github.com/mcgrac/Project_2/blob/main/Images/tutorial4.png)
 
----
 
 ## Level Progression and Upgrades
 
@@ -58,7 +55,6 @@ For example, a character can be developed more heavily into:
 * A support or utility-focused unit
 * A specialist in status effects such as Poison or Burn
 
----
 
 ## Combat Impact
 
@@ -72,7 +68,6 @@ They affect:
 
 This ensures that character progression is meaningful and that each level-up can significantly impact gameplay.
 
----
 
 ## Party Composition
 
