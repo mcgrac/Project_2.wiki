@@ -6,6 +6,8 @@ As players travel across the ocean, they will discover settlements, merchants, t
 
 ## Shops
 
+![Shop](https://github.com/mcgrac/Project_2/blob/main/Images/Shop.png)
+
 Neutral islands provide access to shops where players can purchase:
 
 * Equipment that improves character statistics.
@@ -13,6 +15,8 @@ Neutral islands provide access to shops where players can purchase:
 * Keys used to open treasure chests.
 
 ## Treasure Chests
+
+![Chest](https://github.com/mcgrac/Project_2/blob/main/Images/Chest.png)
 
 All neutral islands contain treasure chests.
 
@@ -26,6 +30,8 @@ The contents of each chest are determined randomly.
 
 ## Inns
 
+![Inn](https://github.com/mcgrac/Project_2/blob/main/Images/Inn.png)
+
 Players may visit inns to recover their crew.
 
 The inn offers two services:
@@ -34,6 +40,8 @@ The inn offers two services:
 * Heal the entire party.
 
 ## Shipyard
+
+![Shipyard](https://github.com/mcgrac/Project_2/blob/main/Images/Dockyard.png)
 
 The ship can be upgraded throughout the game.
 
