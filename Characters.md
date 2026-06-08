@@ -55,6 +55,8 @@ For example, a character can be developed more heavily into:
 * A support or utility-focused unit
 * A specialist in status effects such as Poison or Burn
 
+![Party](https://github.com/mcgrac/Project_2/blob/main/Images/party.png)
+
 
 ## Combat Impact
 
