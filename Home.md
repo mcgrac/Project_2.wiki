@@ -22,3 +22,6 @@ Lead an unlikely crew of cultists and religious followers, forge alliances betwe
 [![Video Title](https://img.youtube.com/vi/STgP90xHDTc/0.jpg)](https://www.youtube.com/watch?v=watch?v=STgP90xHDTc)
 
 https://www.youtube.com/watch?v=STgP90xHDTc
+
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE "Video Title")
